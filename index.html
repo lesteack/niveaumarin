@@ -4,131 +4,184 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>L’élévation du niveau marin — Exposé</title>
-  <meta name="description" content="Comment expliquer l’élévation du niveau marin par les changements climatiques actuels : réchauffement des océans, dilatation thermique et fonte des glaces continentales.">
+  <meta name="description" content="Support de présentation orale : pourquoi le niveau des océans monte avec le réchauffement climatique.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="hero">
+<nav class="topnav" aria-label="Sommaire">
+  <span class="brand">Niveau marin</span>
+  <a href="#intro">Intro</a>
+  <a href="#oceans">I. Océans</a>
+  <a href="#dilatation">II. Dilatation</a>
+  <a href="#glacier">III. Glaces</a>
+  <a href="#mesures">Mesures</a>
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
   <p class="hero-kicker">Exposé de sciences</p>
-  <h1>L’élévation du niveau marin</h1>
+  <h1>L’élévation du<br>niveau marin</h1>
   <p class="hero-sub">Comment l’expliquer par les changements climatiques actuels&nbsp;?</p>
-  <nav class="sommaire" aria-label="Sommaire">
-    <a href="#intro">Introduction</a>
-    <a href="#section-1">I. Réchauffement des océans</a>
-    <a href="#section-2">II. Dilatation thermique</a>
-    <a href="#section-3">III. Fonte des glaces</a>
-    <a href="#mesures">Mesures</a>
-    <a href="#conclusion">Conclusion</a>
-  </nav>
+  <div class="scroll-hint" aria-hidden="true"><span></span></div>
+  <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="wave w1" d="M0,60 C240,110 480,10 720,60 C960,110 1200,10 1440,60 L1440,120 L0,120 Z"></path>
+    <path class="wave w2" d="M0,80 C240,30 480,120 720,80 C960,40 1200,110 1440,70 L1440,120 L0,120 Z"></path>
+  </svg>
 </header>
 
 <main>
 
-  <section id="intro" class="card">
-    <h2>Introduction</h2>
+  <!-- INTRO -->
+  <section id="intro" class="panel">
+    <h2 class="reveal">Introduction</h2>
     <ol class="chaine">
-      <li><strong>Gaz à effet de serre en hausse</strong></li>
-      <li><strong>Température moyenne en hausse</strong></li>
-      <li><strong>Océans plus chauds, glaces qui fondent</strong></li>
-      <li><strong>Niveau marin en hausse</strong></li>
+      <li class="reveal">Gaz à effet de serre <strong>en hausse</strong></li>
+      <li class="reveal">Température moyenne <strong>en hausse</strong></li>
+      <li class="reveal">Océans plus chauds, <strong>glaces qui fondent</strong></li>
+      <li class="reveal">Niveau marin <strong>en hausse</strong></li>
     </ol>
     <div class="defs">
-      <div class="def">
+      <div class="def reveal">
         <h3>Réchauffement climatique</h3>
         <p>Augmentation de la température moyenne de la Terre, principalement due aux gaz à effet de serre d’origine humaine.</p>
       </div>
-      <div class="def">
+      <div class="def reveal">
         <h3>Niveau marin</h3>
         <p>Hauteur moyenne de la surface des océans.</p>
       </div>
     </div>
-    <p class="problematique"><strong>Problématique :</strong> comment expliquer l’élévation du niveau marin liée aux changements climatiques actuels&nbsp;?</p>
+    <p class="problematique reveal"><strong>Problématique :</strong> comment expliquer l’élévation du niveau marin liée aux changements climatiques actuels&nbsp;?</p>
   </section>
 
-  <section id="section-1" class="card">
-    <h2>I. Le réchauffement des océans</h2>
-    <figure>
-      <img src="assets/image1.png" alt="Carte du contenu en chaleur des océans, 1993–2021 (NOAA)">
-      <figcaption>Carte : contenu en chaleur des océans (1993–2021, NOAA).</figcaption>
-    </figure>
-    <h3>Un réchauffement mondial et durable</h3>
-    <p>Docs 1 et 2 : les océans se réchauffent à l’échelle mondiale (1901–2015) et stockent l’énergie en excès depuis 1970.</p>
-    <h3>Où va l’excès d’énergie ? (Doc 3)</h3>
-    <ul class="repartition">
-      <li><strong>93 %</strong> dans l’océan</li>
-      <li><strong>3 %</strong> dans les continents</li>
-      <li><strong>1 %</strong> dans l’atmosphère</li>
-    </ul>
-    <h3>Une forte inertie thermique</h3>
-    <p>L’océan accumule et conserve la chaleur longtemps, y compris en profondeur.</p>
-  </section>
-
-  <section id="section-2" class="card">
-    <h2>II. La dilatation thermique de l’eau</h2>
-    <figure>
-      <img src="assets/image2.png" alt="Schéma de l’expérience : même masse d’eau, plus chaude, donc volume plus grand">
-      <figcaption>Expérience : même masse d’eau, plus chaude, donc volume plus grand.</figcaption>
-    </figure>
-    <div class="comparaison">
-      <div class="col"><h3>Eau froide</h3><p>Volume V</p></div>
-      <div class="col chaud"><h3>Eau chaude</h3><p>Volume V + ΔV</p></div>
-    </div>
-    <p>Doc 7 : quand la température de l’eau augmente, son volume augmente aussi, donc le niveau monte sans ajout d’eau.</p>
-    <p class="formule">Coefficient de dilatation (Doc 8) : α ≈ 1,0 × 10<sup>−4</sup> °C<sup>−1</sup> &nbsp;—&nbsp; ΔV = α × V × ΔT</p>
-    <p>Doc 4 : hausse progressive du niveau des océans depuis 1880.</p>
-  </section>
-
-  <section id="section-3" class="card">
-    <h2>III. La fonte des glaces continentales</h2>
-    <figure>
-      <img src="assets/image3.png" alt="Nares Land (Groenland), 29 juin et 3 juillet 2023 (Copernicus Sentinel-2)">
-      <figcaption>Nares Land (Groenland), 29 juin et 3 juillet 2023 (Copernicus Sentinel-2).</figcaption>
-    </figure>
-    <div class="defs">
-      <div class="def">
-        <h3>Glaciers continentaux : le niveau monte</h3>
-        <p>Doc 6 : Groenland, Antarctique… l’eau de fonte s’ajoute aux océans et fait monter leur niveau.</p>
-      </div>
-      <div class="def">
-        <h3>Banquise : pas d’élévation directe</h3>
-        <p>Niveau inchangé. Doc 5 : la glace flotte déjà et déplace un volume d’eau équivalent à son poids — comme un glaçon qui fond dans un verre.</p>
+  <!-- I. OCEANS -->
+  <section id="oceans" class="panel">
+    <h2 class="reveal">I. Le réchauffement des océans</h2>
+    <div class="split">
+      <figure class="reveal">
+        <img src="assets/image1.png" alt="Carte du contenu en chaleur des océans, 1993–2021 (NOAA)">
+        <figcaption>Contenu en chaleur des océans, 1993–2021 (NOAA). Docs 1–2 : réchauffement mondial 1901–2015, stockage de l’énergie depuis 1970.</figcaption>
+      </figure>
+      <div class="texte reveal">
+        <h3>Où va l’excès d’énergie ? (Doc 3)</h3>
+        <ul class="repartition">
+          <li><span class="pct" data-count="93">0</span><em>% dans l’océan</em></li>
+          <li><span class="pct" data-count="3">0</span><em>% continents</em></li>
+          <li><span class="pct" data-count="1">0</span><em>% atmosphère</em></li>
+        </ul>
+        <h3>Une forte inertie thermique</h3>
+        <p>L’océan accumule et conserve la chaleur longtemps, y compris en profondeur.</p>
       </div>
     </div>
   </section>
 
-  <section id="mesures" class="card">
-    <h2>Des mesures qui confirment</h2>
-    <figure>
-      <img src="assets/image4.png" alt="Banquise arctique en été : 6,70 millions de km² en 1984 contre 3,41 millions de km² en 2012">
-      <figcaption>Banquise arctique en été (Doc 7a).</figcaption>
-    </figure>
-    <div class="kpis">
-      <div class="kpi"><span class="kpi-nombre">6,70 → 3,41</span><span class="kpi-label">millions de km² de banquise arctique (1984 → 2012)</span></div>
-      <div class="kpi"><span class="kpi-nombre">+180 mm</span><span class="kpi-label">niveau marin vers 2005 par rapport à 1900–1905 (satellite Jason-3, Doc 6)</span></div>
+  <!-- II. DILATATION -->
+  <section id="dilatation" class="panel">
+    <h2 class="reveal">II. La dilatation thermique de l’eau</h2>
+    <div class="split">
+      <figure class="reveal">
+        <img src="assets/image2.png" alt="Schéma de l’expérience : même masse d’eau, plus chaude, donc volume plus grand">
+        <figcaption>Expérience : même masse d’eau, plus chaude → volume plus grand.</figcaption>
+      </figure>
+      <div class="texte reveal">
+        <div class="comparaison">
+          <div class="col"><h3>Eau froide</h3><p class="vol">V</p></div>
+          <div class="col chaud"><h3>Eau chaude</h3><p class="vol">V + ΔV</p></div>
+        </div>
+        <p>Doc 7 : quand la température de l’eau augmente, son volume augmente — le niveau monte <strong>sans ajout d’eau</strong>.</p>
+        <p class="formule">α ≈ 1,0 × 10<sup>−4</sup> °C<sup>−1</sup> &nbsp;·&nbsp; ΔV = α × V × ΔT &nbsp;(Doc 8)</p>
+        <p>Doc 4 : hausse progressive du niveau des océans depuis 1880.</p>
+      </div>
     </div>
   </section>
 
-  <section id="conclusion" class="card conclusion">
-    <h2>Conclusion</h2>
-    <p class="fleche-texte">Réchauffement climatique</p>
-    <div class="fleches">
-      <span>Dilatation thermique de l’eau</span>
-      <span>Fonte des glaces continentales</span>
+  <!-- III. GLACIER QUI FOND (scène scroll) -->
+  <section id="glacier" class="glacier-zone">
+    <div class="glacier-sticky">
+      <div class="scene">
+        <div class="glacier" id="glacierBlock" aria-hidden="true"></div>
+        <div class="water" id="waterLevel" aria-hidden="true">
+          <svg class="water-waves" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,12 C50,2 100,22 150,12 C200,2 250,22 300,12 C350,2 400,22 450,12 C500,2 550,22 600,12 L600,24 L0,24 Z"></path>
+          </svg>
+        </div>
+        <div class="drops" id="drops" aria-hidden="true"></div>
+        <p class="glacier-caption" id="glacierCaption">III. La fonte des glaces continentales</p>
+        <p class="glacier-sub" id="glacierSub">Fais défiler : le glacier fond, l’eau rejoint l’océan.</p>
+      </div>
     </div>
-    <p class="fleche-texte">Élévation du niveau marin</p>
-    <div class="aretenir">
+  </section>
+
+  <!-- III texte + images -->
+  <section id="glaces" class="panel">
+    <h2 class="reveal">III. Fonte des glaces : deux cas</h2>
+    <div class="split">
+      <figure class="reveal">
+        <img src="assets/image3.png" alt="Nares Land (Groenland), 29 juin et 3 juillet 2023 (Copernicus Sentinel-2)">
+        <figcaption>Nares Land, Groenland — 29 juin / 3 juillet 2023 (Sentinel-2).</figcaption>
+      </figure>
+      <div class="texte">
+        <div class="def reveal">
+          <h3>Glaciers continentaux : le niveau monte</h3>
+          <p>Doc 6 : Groenland, Antarctique… l’eau de fonte <strong>s’ajoute</strong> aux océans et fait monter leur niveau.</p>
+        </div>
+        <div class="def reveal">
+          <h3>Banquise : pas d’élévation directe</h3>
+          <p>Niveau inchangé. Doc 5 : la glace flotte déjà et déplace un volume d’eau égal à son poids — comme un glaçon dans un verre.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESURES -->
+  <section id="mesures" class="panel dark">
+    <h2 class="reveal">Des mesures qui confirment</h2>
+    <div class="split">
+      <figure class="reveal">
+        <img src="assets/image4.png" alt="Banquise arctique en été, 1984 vs 2012">
+        <figcaption>Banquise arctique en été (Doc 7a).</figcaption>
+      </figure>
+      <div class="texte reveal">
+        <div class="kpi">
+          <span class="kpi-nombre"><span id="banquise">6,70</span> → 3,41</span>
+          <span class="kpi-label">millions de km² de banquise arctique, 1984 → 2012</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-nombre">+<span id="niveauMM">0</span> mm</span>
+          <span class="kpi-label">niveau marin vers 2005 vs référence 1900–1905 (Jason-3, Doc 6)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="conclusion" class="panel conclusion">
+    <h2 class="reveal">Conclusion</h2>
+    <div class="schema reveal">
+      <p class="cause">Réchauffement climatique</p>
+      <div class="fleches">
+        <span>Dilatation thermique de l’eau</span>
+        <span>Fonte des glaces continentales</span>
+      </div>
+      <p class="consequence">Élévation du niveau marin</p>
+    </div>
+    <div class="aretenir reveal">
       <h3>À retenir</h3>
-      <p>Deux phénomènes expliquent l’élévation du niveau marin : la dilatation thermique de l’eau et la fonte des glaces continentales.</p>
-      <p>Les deux sont des conséquences directes du réchauffement climatique, confirmées par les mesures satellitaires.</p>
+      <p>Deux phénomènes expliquent l’élévation du niveau marin : la <strong>dilatation thermique de l’eau</strong> et la <strong>fonte des glaces continentales</strong>.</p>
+      <p>Deux conséquences directes du réchauffement climatique, <strong>confirmées par les satellites</strong>.</p>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p>Exposé — L’élévation du niveau marin. Sources : Docs 1 à 8, NOAA, Copernicus Sentinel-2, satellite Jason-3.</p>
+  <svg class="waves flip" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="wave w1" d="M0,60 C240,110 480,10 720,60 C960,110 1200,10 1440,60 L1440,120 L0,120 Z"></path>
+  </svg>
+  <p>Exposé — L’élévation du niveau marin · Sources : Docs 1–8, NOAA, Copernicus Sentinel-2, Jason-3</p>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
