@@ -1,0 +1,133 @@
+/* Palette Ocean Gradient — cohérente avec le deck */
+:root {
+  --primary: #065A82;
+  --secondary: #1C7293;
+  --navy: #21295C;
+  --text: #2B3A4E;
+  --muted: #6B8FAA;
+  --bg: #F7FAFC;
+  --card: #FFFFFF;
+  --line: #D9E6EF;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Calibri, "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--navy); }
+
+/* --- Hero --- */
+.hero {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--primary) 60%, var(--secondary) 100%);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 6rem 1.5rem 4rem;
+}
+.hero h1 { color: #FFFFFF; font-size: 3rem; margin: 0.5rem 0; }
+.hero-kicker { text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.85rem; color: #CADCFC; }
+.hero-sub { font-size: 1.3rem; color: #CADCFC; }
+
+.sommaire {
+  margin-top: 2.5rem;
+  display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center;
+}
+.sommaire a {
+  color: #FFFFFF; text-decoration: none;
+  border: 1px solid rgba(255,255,255,0.5); border-radius: 999px;
+  padding: 0.4rem 1rem; font-size: 0.9rem;
+  transition: background 0.2s;
+}
+.sommaire a:hover { background: rgba(255,255,255,0.15); }
+
+/* --- Sections --- */
+main { max-width: 60rem; margin: 0 auto; padding: 2rem 1.5rem; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+.card h2 { font-size: 1.8rem; color: var(--primary); margin-bottom: 1.2rem; }
+.card h3 { font-size: 1.15rem; color: var(--secondary); margin: 1.2rem 0 0.4rem; font-family: Calibri, sans-serif; font-weight: bold; }
+
+figure { margin: 1.2rem 0; }
+figure img { max-width: 100%; border-radius: 8px; border: 1px solid var(--line); display: block; }
+figcaption { font-size: 0.85rem; color: var(--muted); font-style: italic; margin-top: 0.4rem; }
+
+/* --- Intro --- */
+.chaine { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 1rem 0 1.5rem; }
+.chaine li {
+  background: var(--primary); color: #FFFFFF; border-radius: 8px;
+  padding: 0.6rem 1rem; font-size: 0.95rem;
+}
+.chaine li + li::before { content: "→"; margin-right: 0.6rem; color: var(--secondary); font-weight: bold; }
+
+.defs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+.def { border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; }
+.def h3 { margin-top: 0; }
+
+.problematique {
+  background: var(--primary); color: #FFFFFF;
+  border-radius: 8px; padding: 1rem 1.2rem; margin-top: 1rem; font-size: 1.05rem;
+}
+
+/* --- Répartition énergie --- */
+.repartition { list-style: none; display: flex; gap: 1rem; margin: 0.8rem 0; }
+.repartition li {
+  flex: 1; text-align: center; background: var(--bg);
+  border: 1px solid var(--line); border-radius: 8px; padding: 0.8rem;
+}
+.repartition strong { display: block; font-size: 1.6rem; color: var(--primary); font-family: Georgia, serif; }
+
+/* --- Dilatation --- */
+.comparaison { display: flex; gap: 1rem; margin: 1rem 0; }
+.comparaison .col {
+  flex: 1; border: 1px solid var(--line); border-radius: 8px;
+  padding: 1rem; text-align: center; background: var(--bg);
+}
+.comparaison .chaud { background: #FDEEEA; border-color: #E8B4A0; }
+.comparaison .chaud h3 { color: #B85042; }
+.formule {
+  font-family: Consolas, monospace; background: var(--bg);
+  border: 1px solid var(--line); border-radius: 8px; padding: 0.8rem 1rem; margin: 1rem 0;
+}
+
+/* --- KPIs --- */
+.kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.2rem; }
+.kpi {
+  border: 1px solid var(--line); border-radius: 8px; padding: 1.2rem; text-align: center; background: var(--bg);
+}
+.kpi-nombre { display: block; font-family: Georgia, serif; font-size: 2rem; color: var(--primary); font-weight: bold; }
+.kpi-label { font-size: 0.9rem; color: var(--muted); }
+
+/* --- Conclusion --- */
+.conclusion { text-align: center; }
+.fleche-texte { font-family: Georgia, serif; font-size: 1.3rem; color: var(--navy); font-weight: bold; margin: 1rem 0; }
+.fleches { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.fleches span {
+  background: var(--secondary); color: #FFFFFF; border-radius: 8px; padding: 0.6rem 1.2rem;
+}
+.aretenir {
+  margin-top: 1.5rem; text-align: left;
+  border: 1px solid var(--line); border-left: 4px solid var(--primary);
+  border-radius: 8px; padding: 1.2rem 1.5rem; background: var(--bg);
+}
+.aretenir h3 { margin: 0 0 0.5rem; color: var(--primary); font-family: Georgia, serif; font-size: 1.2rem; }
+
+footer {
+  text-align: center; color: var(--muted); font-size: 0.85rem;
+  padding: 2rem 1.5rem; border-top: 1px solid var(--line);
+}
+
+@media (max-width: 640px) {
+  .hero h1 { font-size: 2rem; }
+  .defs, .kpis { grid-template-columns: 1fr; }
+  .card { padding: 1.5rem; }
+}
