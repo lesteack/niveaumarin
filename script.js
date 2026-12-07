@@ -77,7 +77,7 @@
   }
 
   var CAPTIONS = [
-    { at: 0.0, t: "Diapositive 4 – La fonte des glaces continentales", s: "Fais défiler : le glacier fond, l’eau rejoint l’océan." },
+    { at: 0.0, t: "La fonte des glaces continentales", s: "Fais défiler : le glacier fond, l’eau rejoint l’océan." },
     { at: 0.45, t: "L’eau de fonte rejoint les océans", s: "Groenland, Antarctique… le volume d’eau des océans augmente (Doc 6)." },
     { at: 0.8, t: "Banquise arctique : forte diminution en été", s: "Surface entre 1984 et 2012 (Doc 7a)." }
   ];
