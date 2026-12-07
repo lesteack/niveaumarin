@@ -211,3 +211,15 @@ footer p { background: var(--deep); color: #B9E1DF; margin: 0; padding: 1.2rem; 
   .wave, .water-waves, .drops span, .scroll-hint span::after { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* --- Version contenu docs --- */
+.doc {
+  font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.14em;
+  color: var(--muted); margin: -1rem 0 1.4rem;
+}
+.puces { margin: 0 0 1.6rem 1.4rem; }
+.puces li { margin-bottom: 0.55rem; }
+.mecanismes { margin: 1rem 0 0 1.6rem; }
+.mecanismes li { margin-bottom: 0.8rem; font-size: 1.25rem; }
+.mecanismes strong { color: var(--primary); }
+.bilan { font-size: 1.3rem; }
