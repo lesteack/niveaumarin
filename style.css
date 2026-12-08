@@ -91,6 +91,8 @@ main { max-width: 72rem; margin: 0 auto; padding: 2rem 1.5rem; }
 .panel.dark figcaption { color: #9CC8C0; }
 
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+.duo-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 2rem; }
+.duo-docs figure { margin: 0; }
 figure img { width: 100%; border-radius: 8px; display: block; }
 figcaption { font-size: 0.95rem; color: var(--muted); font-style: italic; margin-top: 0.6rem; }
 
@@ -201,7 +203,7 @@ footer p { background: var(--deep); color: #B9E1DF; margin: 0; padding: 1.2rem; 
   body { font-size: 1.1rem; }
   h2 { font-size: 2rem; }
   .panel { padding: 1.5rem; }
-  .split { grid-template-columns: 1fr; gap: 1.5rem; }
+  .split, .duo-docs { grid-template-columns: 1fr; gap: 1.5rem; }
   .topnav a { font-size: 0.85rem; }
   .topnav .brand { display: none; }
 }
