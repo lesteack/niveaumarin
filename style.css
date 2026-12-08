@@ -92,7 +92,8 @@ main { max-width: 72rem; margin: 0 auto; padding: 2rem 1.5rem; }
 
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
 .duo-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 2rem; }
-.duo-docs figure { margin: 0; }
+.duo-docs figure { margin: 0; text-align: center; }
+.duo-docs img { max-height: 320px; width: auto; max-width: 100%; margin: 0 auto; display: block; }
 figure img { width: 100%; border-radius: 8px; display: block; }
 figcaption { font-size: 0.95rem; color: var(--muted); font-style: italic; margin-top: 0.6rem; }
 
